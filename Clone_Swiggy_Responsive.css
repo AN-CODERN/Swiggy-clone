@@ -1,0 +1,1113 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.top_container {
+    background-color: #ff5200;
+
+}
+
+.MD_top_P {
+    color: white;
+    font-size: 3.5vw;
+}
+
+.MD_user_Logo {
+    font-size: 4vw;
+    display: block;
+    color: white;
+    background-color: black;
+    border-radius: 50%;
+}
+
+.Illustor_text {
+    color: white;
+    font-size: 2.3vw;
+    font-weight: bold;
+}
+
+.MD_from_control {
+    border-radius: 2vw;
+    font-size: 3vw;
+}
+
+.md-fa-magnifying-glass {
+    color: black;
+}
+
+
+/* Large_Food_Item_card */
+
+.LG-card_Slider {
+    display: inline;
+    color: #ff5200;
+    font-weight: bold;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.249);
+    border-radius: 1em;
+}
+
+/* LG_groceries_card */
+
+.MD_Heading_Instamart {
+    font-size: 3vw;
+    font-weight: bold;
+}
+
+.LG_groceries_card_para {
+    font-size: 1.4vw;
+    text-align: center;
+    font-weight: 500;
+}
+
+
+
+
+/* LG_Hotel_card */
+.LG_Hotel_container_heading {
+    font-size: 3vw;
+    font-weight: bold;
+}
+
+
+.LG_Hotel_card {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/Minister_of-Beer.jpg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+.LG_Hotel_Card_inside {
+    background-image: linear-gradient(transparent, transparent, black);
+    opacity: 100%;
+}
+
+.MD_Image_C_Text {
+    font-size: 2vw;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    border: black;
+}
+
+.MD-fa-star {
+    font-size: 1.4vw;
+    border-radius: 50%;
+    color: white;
+    background-color: #1ba672;
+}
+
+.MD_card_inner_box {
+    display: inline;
+    background-color: #f0f0f5;
+    font-size: 1.7vw;
+    border-radius: 1vw;
+}
+
+.MD_Dark_Green_inner_box {
+    background-color: #1BA672;
+    color: white;
+    font-size: 2vw;
+    font-weight: bold;
+    border-radius: .5vw;
+}
+
+.MD_Card_inner_text_1 {
+    font-size: 1.6vw;
+
+}
+
+.MD_Light_Green_Inner_box {
+    color: #1BA672;
+    background-color: #c8f9e5;
+    font-weight: 500;
+    border-radius: .5vw;
+}
+
+.MD_BLue_Inner_box {
+    color: #684ebf;
+    font-size: 2vw;
+}
+
+.MD_Total_Hotel_card {
+    border-bottom-left-radius: 3%;
+    border-bottom-right-radius: 3%;
+}
+
+.LG_Hotel_card2 {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/Heritage-and-the-fine.jpg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+.LG_Hotel_card3 {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/Bojus-Kitchen.jpg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+.LG_Hotel_card4 {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/Zorro.jpg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+.LG_Hotel_card5 {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/Dokkata.jpg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+.LG_Hotel_card6 {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/Unlocked_kitchen.jpeg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+.LG_Hotel_card7 {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/The-Barbique-Time.jpeg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+.LG_Hotel_card8 {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/The-House-of-cafe.jpg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+.LG_Hotel_card9 {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/Ryu-Roof-Toor.jpg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+/* Tablet Food Delivery */
+
+.MD_Cites_Food {
+    color: black;
+    font-size: 4vw;
+    font-weight: bold;
+}
+
+.Md_Mini_inner_text_See_More {
+    color: #ff5200;
+    font-size: 3vw;
+    text-align: center;
+    border: 1px solid #8c8c8c;
+    border-radius: 2vw;
+    font-weight: bold;
+}
+
+.Md_Mini_inner_text {
+    color: black;
+    font-size: 3vw;
+    text-align: center;
+    border: 1px solid #8c8c8c;
+    border-radius: 2vw;
+}
+
+
+
+
+/* 
+    Footer Part Laptop_view */
+
+.MD_Footer_swiggy_icon_para {
+    font-size: 1.1vw;
+    text-align: end;
+    color: rgba(0, 0, 0, 0.715);
+}
+
+.MD_F_Head {
+    font-weight: bold;
+    font-size: 1.8vw;
+
+}
+
+.MD_Sub-F-Headine {
+    color: rgba(9, 9, 9, 0.553);
+    font-size: 1.8vw;
+    font-weight: 500;
+}
+
+.MD_Footer_image {
+    text-align: end;
+}
+
+.MD_Sub-F-Headine-Sub_city {
+    color: rgba(9, 9, 9, 0.496);
+    font-size: 1.8vw;
+    font-weight: 600;
+    border: 1px solid rgba(9, 9, 9, 0.277);
+    border-radius: 0.5em;
+}
+
+.MD_footer_container {
+    background-color: #F0F0F5;
+}
+
+#Botton_footer_container {
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: #F0F0F5;
+}
+
+
+.fa-brands {
+    font-size: 1.4vw;
+}
+
+.MD_Hori_line {
+    height: .2vh;
+    width: 80vw;
+
+    background-color: #737373;
+
+}
+
+.MD_End_footer_para {
+    color: rgb(0, 0, 0);
+    font-weight: 500;
+    font-size: 1.7vw;
+    text-align: end;
+
+}
+
+
+
+
+/* Full_Desk_top_view */
+
+
+/* CITES CONTAINER */
+
+
+
+#container_LG {
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.LG-CWFD {
+    font-size: 1.5vw;
+    font-weight: bold;
+}
+
+#LG-see_more {
+    color: #ff5200;
+}
+
+.LG-Card_cities {
+    font-weight: 500;
+    width: 17vw;
+    border: 1px solid #bfbfbf;
+    font-size: 1.05vw;
+    border-radius: .7em;
+    text-align: center;
+    color: #333333;
+}
+
+#LG_Card_Scanner {
+    padding: 0;
+    margin: 0;
+}
+
+
+
+/* Hotel CArd Regarding  */
+
+.Hotel_C_top {
+    color: rgba(0, 0, 0, 0.661);
+}
+
+.Hotel_P1 {
+    background-color: #F1F0F4;
+    display: inline;
+    border-radius: 2vw;
+
+}
+
+.Hotel_P2 {
+    font-weight: 500;
+    color: white;
+    background-color: #1BA672;
+    border-radius: 2vw;
+
+}
+
+.Hotel_P3 {
+    color: #1BA672;
+    background-color: #C8F9E4;
+    font-weight: 500;
+    border-radius: 2vw;
+}
+
+.image_hotel_card {
+    background-image: url('https://postimage.me/images/2025/03/31/Hotel-3.jpg');
+    background-size: cover;
+    width: 10vw;
+    height: 11vh;
+    border-top-left-radius: 4vw;
+    border-top-right-radius: 4vw;
+}
+
+.Hotel-Card {
+    border-radius: 4vw;
+}
+
+.Hotel_card_container {
+    border: 1px solid red;
+    overflow-x: auto;
+}
+
+/* Large_Food_Item_card */
+#LGfood_item_Card {
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.LG-card_Slider {
+    display: inline;
+    color: #ff5200;
+    font-weight: bold;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.249);
+    border-radius: 1em;
+}
+
+
+/* LG_groceries_card */
+
+.LG_Heading_Instamart {
+    font-size: 1.9vw;
+    font-weight: bold;
+}
+
+.LG_groceries_card_para {
+    font-size: 1.4vw;
+    text-align: center;
+    font-weight: 500;
+}
+
+
+/* LG_Hotel_card */
+.LG_Hotel_container_heading {
+    font-size: 1.9vw;
+    font-weight: bold;
+}
+
+#LG_Hote_Card {
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+
+
+.LG_Image_C_Text {
+    font-size: 1.1vw;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    border: black;
+}
+
+.LG-fa-star {
+    font-size: .8vw;
+
+    border-radius: 50%;
+    color: white;
+    background-color: #1ba672;
+}
+
+.LG_card_inner_box {
+    display: inline;
+    background-color: #f0f0f5;
+    font-size: 1vw;
+    border-radius: 1vw;
+}
+
+.LG_Dark_Green_inner_box {
+    background-color: #1BA672;
+    color: white;
+    font-size: 1vw;
+    font-weight: bold;
+    border-radius: .5vw;
+}
+
+.LG_Card_inner_text_1 {
+    font-size: .9vw;
+
+}
+
+.LG_Light_Green_Inner_box {
+    color: #1BA672;
+    background-color: #c8f9e5;
+    font-weight: 500;
+    border-radius: .5vw;
+}
+
+.LG_BLue_Inner_box {
+    color: #684ebf;
+    font-size: 1vw;
+}
+
+.LG_Total_Hotel_card {
+    border-bottom-left-radius: 3%;
+    border-bottom-right-radius: 3%;
+}
+
+/* LG_Top_HEadear_Part */
+.top-Header {
+    background-color: #ff5200;
+
+}
+
+.Header_H3 {
+    font-size: 1.2vw;
+    color: white;
+
+}
+
+.bi-arrow-up-right {
+    color: white;
+    font-weight: bold;
+    font-size: 1vw;
+}
+
+.LG-fa-square-arrow-up-right {
+    font-size: 1.3vw;
+
+}
+
+#HH3_getapp {
+    border: 1px solid white;
+    border-radius: 1vw;
+    font-weight: 500;
+}
+
+#HH3-signin {
+    background-color: black;
+    color: white;
+    border-radius: 1vw;
+    font-weight: 500;
+}
+
+.LG-CCC-H1 {
+    color: white;
+    font-size: 3.8vw;
+    text-align: center;
+    font-weight: 700;
+}
+
+.LG-CCC-location {
+    background-color: white;
+    color: rgba(0, 0, 0, 0.584);
+    font-size: 1.4vw;
+    border-radius: 0.8em;
+}
+
+.LG-CCC-Search_bar {
+    background-color: white;
+    color: rgba(0, 0, 0, 0.584);
+    font-size: 1.4vw;
+    border-radius: 0.8em;
+}
+
+.fa-location-dot {
+    color: #ff5200;
+}
+
+
+/* Mobile_VIEw */
+
+
+
+.swiggy_logo_section {
+    background-color: black;
+}
+
+.SLS_h4 {
+    font-size: 2.5vw;
+    font-weight: bold;
+}
+
+.SLS_Anchor {
+    background-color: #fe5200;
+    color: white;
+    font-weight: 500;
+    font-size: 2.7vw;
+    border-radius: 1rem;
+}
+
+/* Logiin Section  */
+
+.login_section {
+    background-color: #fe5200;
+    width: 100%;
+}
+
+.fa-circle-user {
+    font-size: 2rem;
+    color: black;
+    background-color: white;
+    border: 0px solid black;
+    border-radius: 70%;
+}
+
+.LS-H3 {
+    font-weight: 400;
+    font-size: 1.4rem;
+}
+
+/* Search_Section  */
+.search_section {
+    font-size: 0.8rem;
+    border-radius: 0.5rem;
+}
+
+/* Illustor Boy  */
+.illustor_h4 {
+    color: white;
+    font-weight: bold;
+    font-size: .9rem;
+}
+
+.login_section_card {
+    background-color: #fe5200;
+}
+
+/* orizontal Card Slide */
+.card_container {
+
+    border: 1px solid red;
+    display: flex;
+    overflow-x: auto;
+}
+
+.inner_card_item {
+    text-align: center;
+}
+
+.inner_card_Para {
+    font-size: 3.4vw;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.53);
+}
+
+
+/* 
+    Footer Part Laptop_view */
+.footer_container {
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.Footer_swiggy_icon_para {
+    font-size: 1vw;
+    color: rgba(0, 0, 0, 0.715);
+}
+
+.F_Head {
+    font-weight: bold;
+    font-size: 1.3vw;
+
+}
+
+.Sub-F-Headine {
+    color: rgba(9, 9, 9, 0.553);
+    font-size: 1vw;
+    font-weight: 500;
+}
+
+.Sub-F-Headine-Sub_city {
+    color: rgba(9, 9, 9, 0.496);
+    font-size: 1vw;
+    font-weight: 600;
+    border: 1px solid rgba(9, 9, 9, 0.277);
+    border-radius: 0.5em;
+}
+
+.footer_container {
+    background-color: #F0F0F5;
+}
+
+#Botton_footer_container {
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: #F0F0F5;
+}
+
+.full_bottom_andr_Iphone {
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.fa-brands {
+    font-size: 1.4vw;
+}
+
+.Hori_line {
+    height: .2vh;
+    width: 90vw;
+    color: rgb(0, 0, 0);
+    background-color: rgb(0, 0, 0);
+
+}
+
+.End_footer_para {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 1.4vw;
+    text-align: center;
+
+}
+
+
+
+
+/* Tablet Food Delivery */
+
+.MD_Cites_Food {
+    color: black;
+    font-size: 4vw;
+    font-weight: bold;
+}
+
+.SM_Mini_inner_text_See_More {
+    color: #ff5200;
+    font-size: 3vw;
+    text-align: center;
+    border: 1px solid #8c8c8c;
+    border-radius: 2vw;
+    font-weight: bold;
+}
+
+.SM_Mini_inner_text {
+    color: black;
+    font-size: 3vw;
+    text-align: center;
+    border: 1px solid #8c8c8c;
+    border-radius: 2vw;
+}
+
+/* Large_Food_Item_card */
+
+
+.SM-card_Slider {
+
+    color: #ff5200;
+    font-weight: bold;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.249);
+    border-radius: 1em;
+    text-align: center;
+}
+
+/* LG_groceries_card */
+
+.SM_Heading_Instamart {
+    font-size: 3.5vw;
+    font-weight: bold;
+}
+
+.sm_groceries_card_para {
+    font-size: 1.9vw;
+    text-align: center;
+    font-weight: 500;
+}
+
+.SM_Hotel_container_heading {
+    font-size: 3vw;
+    font-weight: bold;
+}
+
+
+.LG_Hotel_card {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/Minister_of-Beer.jpg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+.LG_Hotel_Card_inside {
+    background-image: linear-gradient(transparent, transparent, black);
+    opacity: 100%;
+}
+
+
+
+
+/*  MOBILE CSS */
+
+
+.swiggy_logo_section {
+    background-color: black;
+}
+
+.SLS_h4 {
+    font-size: 2.5vw;
+    font-weight: bold;
+}
+
+.SLS_Anchor {
+    background-color: #fe5200;
+    color: white;
+    font-weight: 500;
+    font-size: 2.7vw;
+    border-radius: 1rem;
+}
+
+/* Logiin Section  */
+
+.login_section {
+    background-color: #fe5200;
+    width: 100%;
+}
+
+.fa-circle-user {
+    font-size: 2rem;
+    color: black;
+    background-color: white;
+    border: 0px solid black;
+    border-radius: 70%;
+}
+
+.LS-H3 {
+    font-weight: 400;
+    font-size: 1.4rem;
+}
+
+/* Search_Section  */
+.search_section {
+    font-size: 0.8rem;
+    border-radius: 0.5rem;
+}
+
+/* Illustor Boy  */
+.illustor_h4 {
+    color: white;
+    font-weight: bold;
+    font-size: 3.5vw;
+}
+
+.login_section_card {
+    background-color: #fe5200;
+}
+
+/* orizontal Card Slide */
+.card_container {
+
+    border: 1px solid red;
+    display: flex;
+    overflow-x: auto;
+}
+
+.inner_card_item {
+    text-align: center;
+}
+
+.inner_card_Para {
+    font-size: 3.4vw;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.53);
+}
+
+
+
+/* 
+Footer Part */
+
+.SMF_Head {
+    font-weight: bold;
+    font-size: 4.6vw;
+
+}
+
+.SMSub-F-Headine {
+    color: rgba(9, 9, 9, 0.496);
+    font-size: 4.5vw;
+    font-weight: 500;
+}
+
+.SMSub-F-Headine-Sub_city {
+    color: rgba(9, 9, 9, 0.496);
+    font-size: 5vw;
+    font-weight: 600;
+    border: 1px solid rgba(9, 9, 9, 0.277);
+    border-radius: 0.5em;
+}
+
+.body_heading {
+    font-weight: bold;
+    font-size: 5vw;
+}
+
+.SMBH_Sub_outer_Para {
+    border: 1px solid rgba(9, 9, 9, 0.277);
+    border-radius: 0.5em;
+}
+
+.SMBH_Sub_inner_Para {
+
+    text-align: center;
+    font-size: 2.6vw;
+    font-weight: 600;
+}
+
+.SMBH-Last-outer-part {
+    border: 1px solid rgba(9, 9, 9, 0.277);
+    border-radius: 0.5em;
+}
+
+.SMBH-Last-inner-part {
+    text-align: center;
+    font-size: 3.5vw;
+    font-weight: bold;
+    color: rgba(255, 81, 0, 0.872);
+}
+
+.footer_container {
+    background-color: #F0F0F5;
+}
+
+.SMFooter_swiggy_icon_para {
+    font-size: 4.5vw;
+}
+
+.SMfa-brands {
+    font-size: 5vw;
+}
+
+.SMHori_line {
+    height: 0.1vh;
+    width: 85vw;
+    color: black;
+    background-color: black;
+    text-align: center;
+}
+
+.SMEnd_footer_para {
+    color: black;
+    font-weight: bold;
+    font-size: 3vw;
+    text-align: center;
+}
+
+/* Tablet Food Delivery */
+
+.MD_Cites_Food {
+    color: black;
+    font-size: 4vw;
+    font-weight: bold;
+}
+
+.SM_Mini_inner_text_See_More {
+    color: #ff5200;
+    font-size: 3vw;
+    text-align: center;
+    border: 1px solid #8c8c8c;
+    border-radius: 2vw;
+    font-weight: bold;
+}
+
+.SM_Mini_inner_text {
+    color: black;
+    border: 1px solid #8c8c8c;
+    font-size: 3vw;
+    text-align: center;
+    border-radius: 2vw;
+
+}
+
+
+/* Large_Food_Item_card */
+
+
+.SM-card_Slider {
+
+    color: #ff5200;
+    font-weight: bold;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.249);
+    border-radius: 1em;
+    text-align: center;
+    font-size: 4vw;
+}
+
+/* LG_groceries_card */
+
+.SM_Heading_Instamart {
+    font-size: 3.5vw;
+    font-weight: bold;
+}
+
+.sm_groceries_card_para {
+    font-size: 2.8vw;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* SM_Hotel_card */
+.SM_Hotel_container_heading {
+    font-size: 3vw;
+    font-weight: bold;
+}
+
+
+.LG_Hotel_card {
+
+    background-repeat: no-repeat;
+    background-image: url("https://postimage.me/images/2025/04/06/Minister_of-Beer.jpg");
+    background-size: cover;
+    border-top-right-radius: 6%;
+    border-top-left-radius: 6%;
+}
+
+.LG_Hotel_Card_inside {
+    background-image: linear-gradient(transparent, transparent, black);
+    opacity: 100%;
+}
+
+.SM_Image_C_Text {
+    font-size: 2vw;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    border: black;
+}
+
+.SM-fa-star {
+    font-size: 1.4vw;
+    border-radius: 50%;
+    color: white;
+    background-color: #1ba672;
+}
+
+.SM_card_inner_box {
+    display: inline;
+    background-color: #f0f0f5;
+    font-size: 2vw;
+    border-radius: 1vw;
+}
+
+.SM_Dark_Green_inner_box {
+    background-color: #1BA672;
+    color: white;
+    font-size: 1.6vw;
+    font-weight: bold;
+    border-radius: .5vw;
+}
+
+.SM_Card_inner_text_1 {
+    font-size: 1.5vw;
+
+}
+
+.SM_Light_Green_Inner_box {
+    color: #1BA672;
+    background-color: #c8f9e5;
+    font-weight: 500;
+    font-size: 2vw;
+    border-radius: .5vw;
+}
+
+.SM_BLue_Inner_box {
+    color: #684ebf;
+    font-size: 1.5vw;
+}
+
+.SM_Total_Hotel_card {
+    border-bottom-left-radius: 3%;
+    border-bottom-right-radius: 3%;
+}
+
+.SM-card_Slider_Hotel {
+    color: #ff5200;
+    font-weight: bold;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.249);
+    border-radius: 1em;
+    text-align: center;
+}
+
+
+.ESM_Image_C_Text {
+    font-size: 2vw;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    border: black;
+}
+
+.ESM-fa-star {
+    font-size: 1.4vw;
+    border-radius: 50%;
+    color: white;
+    background-color: #1ba672;
+}
+
+.ESM_card_inner_box {
+    display: inline;
+    background-color: #f0f0f5;
+    font-size: 2vw;
+    border-radius: 1vw;
+}
+
+.ESM_Dark_Green_inner_box {
+    background-color: #1BA672;
+    color: white;
+    font-size: 1.6vw;
+    font-weight: bold;
+    border-radius: .5vw;
+}
+
+.ESM_Card_inner_text_1 {
+    font-size: 1.5vw;
+
+}
+
+.ESM_Light_Green_Inner_box {
+    color: #1BA672;
+    background-color: #c8f9e5;
+    font-weight: 500;
+    font-size: 2vw;
+    border-radius: .5vw;
+}
+
+.ESM_BLue_Inner_box {
+    color: #684ebf;
+    font-size: 1.5vw;
+}
+
+.ESM-card_Slider_Hotel {
+    color: #ff5200;
+    font-weight: bold;
+    background-color: transparent;
+    border: 2px solid rgba(0, 0, 0, 0.249);
+    border-radius: 1em;
+    font-size: 3.5vw;
+    text-align: center;
+}
